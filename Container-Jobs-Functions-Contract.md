@@ -32,8 +32,8 @@ In order to answer these functions, you will need to have a database already ful
 * **Exceptions :** If you cannot find a job with the corresponding id, send -1. If you can find a job, but it already has a value in its “server_id” field or that it already has the status “PROCESSING”, send 0.
 
 ## “When no more jobs are waiting” function
-* **Function name :** least_arr_time
-* **Full definition :** int arrival_time least_arr_time()
+* **Function name :** least_end_time
+* **Full definition :** int arrival_time least_end_time()
 * **Parameters :** none
 * **Description :** If everything is normal, you should have no more “WAITING” status at this point. I would like if you can read all the database, before doing the following task, to verify that there is no “WAITING” at all.
 When this function is called, you are expected to do only one task :
