@@ -4,8 +4,8 @@
 In order to answer these functions, you will need to have a database already full of jobs and you will need to have all the end_times calculated and written down in the database (end_time = arrival_time + duration).
 
 ## “Updating the time system” function
-* **Function name :** sys_time_inc
-* **Full definition :** int arrival_time sys_time_inc()
+* **Function name :** least_arrival_time
+* **Full definition :** int arrival_time least_arrival_time()
 * **Parameters :** none
 * **Description :** You have to read all the jobs in the database and to find the one that has the least arrival time AND that has the status “WAITING”. It might be several jobs corresponding to this definition, but it does not matter. All I need is the arrival_time of this job, return as an integer.
 * **Exceptions :** If there is no jobs corresponding to this definition, send me -1.
